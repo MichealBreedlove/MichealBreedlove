@@ -7,13 +7,15 @@ I manage the culinary farm at PRESS Napa Valley and support the ordering app I b
 
 [Portfolio](https://www.michealbreedlove.com/) · [One-page résumés](https://www.michealbreedlove.com/resume.html#resumes) · [LinkedIn](https://www.linkedin.com/in/micheal-breedlove/)
 
-## When a pick fails to save
+## Inside PressFarm.io
+
+[![The edible flower index on PressFarm.io](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
+
+[Watch the 25-second site tour](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [View five screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html) · [Visit PressFarm.io](https://pressfarm.io/about)
+
+The tour shows the public flower index, the farm management menu and a blank planter box form. Customer orders stay private.
 
 In the field it took 7–9 seconds to reload the order after checking off a single crop. I changed the app so the checkmark responds immediately. The total advances only after the save succeeds. If the save fails, the checkmark rolls back and the picker can retry.
-
-[![Watch the 26-second PRESS Farm walkthrough with fictional orders](https://www.michealbreedlove.com/assets/demo/press-farm-poster.webp)](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html)
-
-[Watch or read all six steps](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html) · [Try a failed save](https://www.michealbreedlove.com/press-farm.html#farm-demo)
 
 ## Investigations and support
 
