@@ -9,11 +9,11 @@ I manage the culinary farm at PRESS Napa Valley and support the ordering app I b
 
 ## Inside PressFarm.io
 
-[![PressFarm.io order filters for week, restaurant, crop and a custom date range.](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg?v=b2a4fe7662)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
+[![PressFarm.io chef preview showing Saturday’s delivery date, a search for Bay and the Bay Leaf result.](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg?v=00c7ff2b0e)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
 
-[Watch the workflow (00:51)](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [Transcript and screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html#screens) · [Public farm page](https://pressfarm.io/about)
+[Watch the order walkthrough (01:45)](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [Transcript and screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-order.html#screens) · [Farm planning and weekly updates (00:51)](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html)
 
-I built this internal tool for the farm I manage and the kitchens at PRESS and Understudy. The video follows a search for basil through availability, order history and the harvest screen.
+I built this internal app for [the farm I manage](https://pressfarm.io/about) and the kitchens at PRESS and Understudy. The walkthrough shows how chefs, farm hands and receivers use it. I also show the role settings and compare quarterly and yearly reports.
 
 In the field it took 7–9 seconds to reload the order after checking off a single crop. I changed the app so the checkmark responds immediately. The total advances only after the save succeeds. If the save fails, the checkmark rolls back and the picker can retry.
 
