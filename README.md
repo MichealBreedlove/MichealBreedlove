@@ -1,76 +1,42 @@
 # Micheal Breedlove
 
-Security Engineering · AI Infrastructure · SRE · GitOps
-Fairfield, CA (remote/hybrid)
+**SOC analyst candidate in Fairfield, California**  
+U.S. Army veteran studying cybersecurity at Western Governors University.
 
----
+I build tools to help people make decisions. At PRESS Napa Valley, I manage the culinary farm and built the app two kitchens use to check quantities and order produce. In my four-node Windows and Linux lab, I work on log analysis, monitoring and recovery.
 
-## Fastest proof
+[Portfolio](https://www.michealbreedlove.com/) · [Résumé PDF](https://www.michealbreedlove.com/assets/Micheal-Breedlove-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/micheal-breedlove/)
 
-- **Architecture:** [AI Cluster - 4-node lab overview](https://michealbreedlove.com/ai-cluster.html)
-- **Flagship work:** [Case studies (SRE pipeline, GitOps backups)](https://michealbreedlove.com/projects.html#flagship)
-- **Proof Pack:** [Artifacts - dashboards, postmortems, configs, test reports](https://michealbreedlove.com/proof.html)
-- **Resume:** [PDF](https://michealbreedlove.com/assets/Micheal-Breedlove-Resume.pdf)
-- **Portfolio:** [michealbreedlove.com](https://michealbreedlove.com)
+## Two work samples
 
----
+- [Investigating SSH sign-ins](https://www.michealbreedlove.com/auth-log-review.html) — a simulated case with five failed sign-ins, a success from another address and my handoff notes.
+- [PRESS Farm](https://www.michealbreedlove.com/press-farm.html) — how I built and run an ordering app used by two restaurant kitchens.
 
-## What I build
+## Explore the code
 
-I build secure, reliable infrastructure and automation systems with measurable outcomes.
+| Project | What to look for |
+| --- | --- |
+| [Linux authentication logs](https://github.com/MichealBreedlove/security-toolkit/blob/main/scripts/log_analysis.sh) | My Bash script groups failed SSH logins by source address and flags repeated failures for review. The count is a starting point for investigation. |
+| [Wazuh monitoring](https://github.com/MichealBreedlove/aegis-cluster-mcp) | I built an integration to check reporting agents and retrieve recent alerts alongside infrastructure health. |
+| [Configuration backups](https://github.com/MichealBreedlove/gitops-backup-system/blob/main/.github/workflows/secret-scan.yml) | See the GitHub Actions checks for credential patterns on pushes and pull requests. |
+| [Service reliability](https://github.com/MichealBreedlove/sre-reliability-pipeline/blob/main/tests/test_integration.py) | Integration tests cover healthy and degraded services, incident handling and conditions for pausing automation. |
 
-Current work focuses on:
+## One lab incident
 
-- Reliability engineering (SLOs, error budgets, burn-rate alerting)
-- Infrastructure automation and GitOps
-- Security-focused system design
-- Incident response and operational tooling
+My inference service slowed from under half a second to over two seconds per request. I traced the slowdown to another process using GPU memory, stopped it and verified that response times recovered. The incident stayed open for 13 minutes.
 
-All work is demonstrated through a real multi-node homelab and documented case studies.
-
----
-
-## Featured work
-
-### AI Cluster Architecture
-
-Interactive architecture overview of a 4-node AI and infrastructure lab: GPU inference, Proxmox virtualization, SRE automation, and security boundaries.
-
-[View architecture](https://michealbreedlove.com/ai-cluster.html)
-
-### Reliability Pipeline (SRE)
-
-SLO evaluation, burn-rate alerting, incident tracking, postmortem generation, and safety gates that block risky automation when reliability is degraded.
-
-[Read case study](https://michealbreedlove.com/case-study-sre-pipeline.html)
-
-### GitOps Backup System
-
-Automated daily backups from 4 nodes with CI-enforced secret scanning (11 patterns), sanitization, and restore verification.
-
-[Read case study](https://michealbreedlove.com/case-study-gitops-backups.html)
-
----
-
-## Tooling
-
-**Languages:** Python, Bash, PowerShell, SQL
-**Infrastructure:** Linux, Proxmox, networking, storage
-**Automation:** GitHub Actions, Ansible, systemd
-**Practices:** SLOs, incident response, postmortems, least privilege, secrets hygiene
-
----
+[Incident report](https://www.michealbreedlove.com/assets/proof/postmortem-example.md) · [Lab architecture](https://www.michealbreedlove.com/ai-cluster.html) · [All projects](https://www.michealbreedlove.com/projects.html)
 
 ## Background
 
-U.S. Army Veteran - 35N Signals Intelligence Analyst (prior TS/SCI, CT polygraph, expired 2020)
-B.S. Cybersecurity & Information Assurance - WGU (in progress)
+- **PRESS Napa Valley.** I built and maintain PRESS Farm with Next.js, TypeScript and Supabase. It supports ordering for PRESS, Understudy, PRESS Bar and Events.
+- **U.S. Army.** I attended Signals Intelligence Analyst (35N) training from July 2012 to July 2013. I reclassified before completing the course and served as a Unit Supply Specialist (92Y) from August 2013 to October 2015. As the brigade’s sole armorer, I managed weapons accountability, access controls and inventory records.
+- **Education.** B.S. in Cybersecurity and Information Assurance at WGU, in progress. I earned CompTIA Tech+ and am studying for A+. Security+ is planned through my degree program.
 
----
+## Tools I use
 
-## Connect
+- Monitoring and networking — Wazuh, Prometheus, Grafana, OPNsense, VLANs
+- Systems and storage — Windows, Linux, Proxmox, TrueNAS, ZFS
+- Automation — Python, Bash, PowerShell, Ansible, GitHub Actions
 
-- [Portfolio](https://michealbreedlove.com)
-- [LinkedIn](https://www.linkedin.com/in/micheal-breedlove)
-- [GitHub](https://github.com/MichealBreedlove)
-- Email: mikejohnbreedlove@gmail.com
+I'm open to security operations and IT operations opportunities in Northern California or remote. [Email me](mailto:mikejohnbreedlove@gmail.com).
