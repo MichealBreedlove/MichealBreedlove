@@ -9,7 +9,7 @@ I manage the culinary farm at PRESS Napa Valley and support the ordering app I b
 
 ## Inside PressFarm.io
 
-[![PressFarm.io chef preview showing Saturday’s delivery date, a search for Bay and the Bay Leaf result.](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg?v=00c7ff2b0e)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
+[![PressFarm.io chef preview showing Saturday’s delivery date, a search for Bay and the Bay Leaf result.](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg?v=6352ffb6c9)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
 
 [Watch the order walkthrough (01:45)](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [Transcript and screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-order.html#screens) · [Farm planning and weekly updates (00:51)](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html)
 
