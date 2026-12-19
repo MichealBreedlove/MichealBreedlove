@@ -1,16 +1,26 @@
 # Micheal Breedlove
 
-**SOC analyst candidate in Fairfield, California**  
+**Cybersecurity & IT Operations · Fairfield, California**  
 U.S. Army veteran studying cybersecurity at Western Governors University.
 
-I build tools to help people make decisions. At PRESS Napa Valley, I manage the culinary farm and built the app two kitchens use to check quantities and order produce. In my four-node Windows and Linux lab, I work on log analysis, monitoring and recovery.
+I manage the culinary farm at PRESS Napa Valley and support the ordering app I built for two restaurant kitchens. In my four-node Windows and Linux lab, I investigate sign-ins, troubleshoot services and test recovery procedures.
 
-[Portfolio](https://www.michealbreedlove.com/) · [Résumé PDF](https://www.michealbreedlove.com/assets/Micheal-Breedlove-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/micheal-breedlove/)
+[Portfolio](https://www.michealbreedlove.com/) · [One-page résumés](https://www.michealbreedlove.com/resume.html#resumes) · [LinkedIn](https://www.linkedin.com/in/micheal-breedlove/)
 
-## Two work samples
+## When a pick fails to save
 
-- [Investigating SSH sign-ins](https://www.michealbreedlove.com/auth-log-review.html) — a simulated case with five failed sign-ins, a success from another address and my handoff notes.
-- [PRESS Farm](https://www.michealbreedlove.com/press-farm.html) — how I built and run an ordering app used by two restaurant kitchens.
+In the field it took 7–9 seconds to reload the order after checking off a single crop. I changed the app so the checkmark responds immediately. The total advances only after the save succeeds. If the save fails, the checkmark rolls back and the picker can retry.
+
+[![Watch the 26-second PRESS Farm walkthrough with fictional orders](https://www.michealbreedlove.com/assets/demo/press-farm-poster.webp)](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html)
+
+[Watch or read all six steps](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html) · [Try a failed save](https://www.michealbreedlove.com/press-farm.html#farm-demo)
+
+## Investigations and support
+
+- [Which Windows session ended?](https://www.michealbreedlove.com/windows-session-review.html) I matched sign-in and sign-out events by logon ID in a simulated investigation.
+- [Should I escalate this SSH login?](https://www.michealbreedlove.com/auth-log-review.html) Five failures precede a successful sign-in from a different address. I walk through a simulated case and my handoff.
+- [When can I close a ticket?](https://github.com/MichealBreedlove/security-toolkit/tree/main/examples/help-desk) I used PowerShell to work through three fictional access requests and test approval and verification rules.
+- [Did the DNS server answer?](https://github.com/MichealBreedlove/security-toolkit/tree/main/examples/loopback) Five messages from a controlled loopback exercise show the difference between a timeout and an error response.
 
 ## Explore the code
 
@@ -18,7 +28,7 @@ I build tools to help people make decisions. At PRESS Napa Valley, I manage the 
 | --- | --- |
 | [Linux authentication logs](https://github.com/MichealBreedlove/security-toolkit/blob/main/scripts/log_analysis.sh) | My Bash script groups failed SSH logins by source address and flags repeated failures for review. The count is a starting point for investigation. |
 | [Wazuh monitoring](https://github.com/MichealBreedlove/aegis-cluster-mcp) | I built an integration to check reporting agents and retrieve recent alerts alongside infrastructure health. |
-| [Configuration backups](https://github.com/MichealBreedlove/gitops-backup-system/blob/main/.github/workflows/secret-scan.yml) | See the GitHub Actions checks for credential patterns on pushes and pull requests. |
+| [Configuration backups](https://github.com/MichealBreedlove/gitops-backup-system/blob/main/docs/restore-fallback.md) | A local recovery test restored the older file in all 20 fallback trials. When both copies failed validation, the current file stayed intact. |
 | [Service reliability](https://github.com/MichealBreedlove/sre-reliability-pipeline/blob/main/tests/test_integration.py) | Integration tests cover healthy and degraded services, incident handling and conditions for pausing automation. |
 
 ## One lab incident
@@ -39,4 +49,4 @@ My inference service slowed from under half a second to over two seconds per req
 - Systems and storage — Windows, Linux, Proxmox, TrueNAS, ZFS
 - Automation — Python, Bash, PowerShell, Ansible, GitHub Actions
 
-I'm open to security operations and IT operations opportunities in Northern California or remote. [Email me](mailto:mikejohnbreedlove@gmail.com).
+I’m interested in security operations, IT operations and application support in Northern California or remotely. [Email me](mailto:mikejohnbreedlove@gmail.com).
