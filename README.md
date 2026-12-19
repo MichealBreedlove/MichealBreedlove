@@ -9,11 +9,11 @@ I manage the culinary farm at PRESS Napa Valley and support the ordering app I b
 
 ## Inside PressFarm.io
 
-[![The edible flower index on PressFarm.io](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
+[![PressFarm.io order filters for week, restaurant, crop and a custom date range.](https://www.michealbreedlove.com/assets/demo/pressfarm-card.jpg?v=b2a4fe7662)](https://www.michealbreedlove.com/press-farm.html#farm-demo)
 
-[Watch the 25-second site tour](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [View five screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html) · [Visit PressFarm.io](https://pressfarm.io/about)
+[Watch the workflow (00:51)](https://www.michealbreedlove.com/press-farm.html#farm-demo) · [Transcript and screenshots](https://www.michealbreedlove.com/assets/demo/press-farm-steps.html#screens) · [Public farm page](https://pressfarm.io/about)
 
-The tour shows the public flower index, the farm management menu and a blank planter box form. Customer orders stay private.
+I built this internal tool for the farm I manage and the kitchens at PRESS and Understudy. The video follows a search for basil through availability, order history and the harvest screen.
 
 In the field it took 7–9 seconds to reload the order after checking off a single crop. I changed the app so the checkmark responds immediately. The total advances only after the save succeeds. If the save fails, the checkmark rolls back and the picker can retry.
 
@@ -41,7 +41,7 @@ My inference service slowed from under half a second to over two seconds per req
 
 ## Background
 
-- **PRESS Napa Valley.** I built and maintain PRESS Farm with Next.js, TypeScript and Supabase. It supports ordering for PRESS, Understudy, PRESS Bar and Events.
+- **PRESS Napa Valley.** I built and maintain PRESS Farm with Next.js, TypeScript and Supabase. Both restaurant kitchens use it to order produce, including for the bar and events.
 - **U.S. Army.** I attended Signals Intelligence Analyst (35N) training from July 2012 to July 2013. I reclassified before completing the course and served as a Unit Supply Specialist (92Y) from August 2013 to October 2015. As the brigade’s sole armorer, I managed weapons accountability, access controls and inventory records.
 - **Education.** B.S. in Cybersecurity and Information Assurance at WGU, in progress. I earned CompTIA Tech+ and am studying for A+. Security+ is planned through my degree program.
 
