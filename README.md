@@ -17,9 +17,11 @@ I built this internal app for [the farm I manage](https://pressfarm.io/about) an
 
 In the field it took 7–9 seconds to reload the order after checking off a single crop. I changed the app so the checkmark responds immediately. The total advances only after the save succeeds. If the save fails, the checkmark rolls back and the picker can retry.
 
+[Why did eight containers show up as 16?](https://www.michealbreedlove.com/press-farm.html#receiver-check) I checked for real extras, traced a discrepancy to two records for the same delivery and tested how to preserve genuine over-deliveries.
+
 ## Investigations and support
 
-- [Which Windows session ended?](https://www.michealbreedlove.com/windows-session-review.html) I matched sign-in and sign-out events by logon ID in a simulated investigation.
+- [Which Windows session ended?](https://www.michealbreedlove.com/windows-session-review.html) In this simulated Wazuh case I matched four events by logon ID, checked the two durations in PowerShell and wrote an analyst handoff.
 - [Should I escalate this SSH login?](https://www.michealbreedlove.com/auth-log-review.html) Five failures precede a successful sign-in from a different address. I walk through a simulated case and my handoff.
 - [When can I close a ticket?](https://github.com/MichealBreedlove/security-toolkit/tree/main/examples/help-desk) I used PowerShell to work through three fictional access requests and test approval and verification rules.
 - [Did the DNS server answer?](https://github.com/MichealBreedlove/security-toolkit/tree/main/examples/loopback) Five messages from a controlled loopback exercise show the difference between a timeout and an error response.
@@ -33,7 +35,11 @@ In the field it took 7–9 seconds to reload the order after checking off a sing
 | [Configuration backups](https://github.com/MichealBreedlove/gitops-backup-system/blob/main/docs/restore-fallback.md) | A local recovery test restored the older file in all 20 fallback trials. When both copies failed validation, the current file stayed intact. |
 | [Service reliability](https://github.com/MichealBreedlove/sre-reliability-pipeline/blob/main/tests/test_integration.py) | Integration tests cover healthy and degraded services, incident handling and conditions for pausing automation. |
 
-## One lab incident
+## Inside my four-node lab
+
+[![A Windows coordinator and three Linux workers in my four-node lab.](https://www.michealbreedlove.com/assets/demo/lab-card.jpg)](https://www.michealbreedlove.com/ai-cluster.html#lab-tour)
+
+[Watch the lab tour (01:12)](https://www.michealbreedlove.com/ai-cluster.html#lab-tour) · [Explore the network](https://www.michealbreedlove.com/ai-cluster.html#network-map) · [Review the recovery tests](https://www.michealbreedlove.com/ai-cluster.html#restore)
 
 My inference service slowed from under half a second to over two seconds per request. I traced the slowdown to another process using GPU memory, stopped it and verified that response times recovered. The incident stayed open for 13 minutes.
 
